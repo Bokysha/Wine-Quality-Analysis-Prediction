@@ -1,0 +1,39 @@
+{
+    "model_name": "LightGBM",
+    "saved_at": "2026-04-23T11:04:43.592285",
+    "features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+    ],
+    "target": "quality_binary",
+    "target_mapping": {
+        "0": "lose vino (quality 3-5)",
+        "1": "dobro vino (quality 6-8)"
+    },
+    "best_params": {
+        "classifier__learning_rate": 0.05,
+        "classifier__max_depth": 3,
+        "classifier__n_estimators": 100,
+        "classifier__num_leaves": 15
+    },
+    "val_metrics": {
+        "Accuracy": 0.6047,
+        "F1_weighted": 0.5893,
+        "ROC_AUC": 0.7734,
+        "Best_CV": 5
+    },
+    "test_metrics": {
+        "accuracy": 0.6453488372093024,
+        "f1_weighted": 0.6256806770363356,
+        "roc_auc": 0.7276241584700512
+    }
+}
